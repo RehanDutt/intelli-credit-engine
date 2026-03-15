@@ -1,0 +1,6 @@
+streamlit
+google-generativeai
+pypdf
+python-dotenv
+duckduckgo-search
+python-docx
